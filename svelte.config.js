@@ -1,4 +1,3 @@
-
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
   vitePlugin: {

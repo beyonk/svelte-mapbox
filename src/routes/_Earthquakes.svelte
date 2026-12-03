@@ -86,7 +86,7 @@
 
       map.easeTo({
         center: features[0].geometry.coordinates,
-        zoom: zoom
+        zoom
       })
     })
   })
@@ -100,14 +100,14 @@
 
   map.on('click', 'unclustered-point', function (e) {
     const coordinates = e.features[0].geometry.coordinates.slice()
-  
+
     // Ensure that if the map is zoomed out such that multiple
     // copies of the feature are visible, the popup appears
     // over the copy being pointed to.
     while (Math.abs(e.lngLat.lng - coordinates[0]) > 180) {
       coordinates[0] += e.lngLat.lng > coordinates[0] ? 360 : -360
     }
-  
+
     map.setCenter(coordinates)
 
     new mapbox.Popup({})
@@ -115,16 +115,16 @@
       .setHTML('<div id="mini-scroller"></div>')
       .addTo(map)
 
-      mount(MiniScroller, {
-        target: document.getElementById('mini-scroller'),
-        props: {}
-      })
+    mount(MiniScroller, {
+      target: document.getElementById('mini-scroller'),
+      props: {}
+    })
   })
-  
+
   map.on('mouseenter', 'unclustered-point', function () {
     map.getCanvas().style.cursor = 'pointer'
   })
-  
+
   map.on('mouseleave', 'unclustered-point', function () {
     map.getCanvas().style.cursor = ''
   })
