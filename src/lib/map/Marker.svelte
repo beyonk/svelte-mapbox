@@ -8,7 +8,7 @@
     return Math.round(Math.random() * 255)
   }
 
-  let {
+  const {
     lat,
     lng,
     label = 'Marker',

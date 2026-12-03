@@ -105,9 +105,9 @@
 
 <div
   {@attach mapAttachment(
-      optionsWithDefaults,
-      { onready: init, ondragend, ondrag, onmoveend, onzoomstart, onzoom, onzoomend }
-    )}
+    optionsWithDefaults,
+    { onready: init, ondragend, ondrag, onmoveend, onzoomstart, onzoom, onzoomend }
+  )}
   {...rest}
   role="presentation"
 >

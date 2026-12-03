@@ -1,6 +1,14 @@
 {
   "name": "@beyonk/svelte-mapbox",
   "version": "12.1.5",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyonk/svelte-mapbox.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
   "scripts": {
     "dev": "vite dev --port 3030",
     "build": "vite build",
@@ -8,13 +16,10 @@
     "lint": "eslint ."
   },
   "devDependencies": {
-    "@beyonk/eslint-config": "^9.1.4",
-    "@eslint/eslintrc": "^3.1.0",
-    "@eslint/js": "^9.14.0",
+    "@beyonk/eslint-config": "^10.1.1",
     "@sveltejs/kit": "^2.64.0",
     "@sveltejs/vite-plugin-svelte": "^7.1.2",
-    "eslint": "^9.14.0",
-    "eslint-plugin-svelte": "^2.46.0",
+    "eslint": "^9.39.4",
     "svelte": "^5.56.3",
     "svelte2tsx": "^0.7.56",
     "typescript": "^6.0.3",
@@ -25,10 +30,6 @@
   },
   "exports": {
     ".": "./src/lib/components.js"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/beyonk/svelte-mapbox.git"
   },
   "types": "./components.d.ts",
   "type": "module",

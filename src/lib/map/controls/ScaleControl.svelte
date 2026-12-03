@@ -6,7 +6,7 @@
   const map = getMap()
   const mapbox = getMapbox()
 
-  let { position = 'bottom-right', options = {} } = $props()
+  const { position = 'bottom-right', options = {} } = $props()
 
   const optionsWithDefaults = untrack(() => Object.assign({
     maxWidth: 80,

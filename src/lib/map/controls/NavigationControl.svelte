@@ -6,7 +6,7 @@
   const map = getMap()
   const mapbox = getMapbox()
 
-  let { position = 'top-right', options = {} } = $props()
+  const { position = 'top-right', options = {} } = $props()
 
   const nav = new mapbox.NavigationControl(untrack(() => options))
   map.addControl(nav, untrack(() => position))

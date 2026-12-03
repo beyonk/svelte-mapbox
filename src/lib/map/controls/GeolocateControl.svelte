@@ -6,7 +6,7 @@
   const map = getMap()
   const mapbox = getMapbox()
 
-  let { position = 'top-left', options = {}, onerror, ongeolocate, onoutofmaxbounds, ontrackuserlocationend, ontrackuserlocationstart, ...rest } = $props()
+  const { position = 'top-left', options = {}, onerror, ongeolocate, onoutofmaxbounds, ontrackuserlocationend, ontrackuserlocationstart, ...rest } = $props()
 
   let dispatcher = $state()
 
