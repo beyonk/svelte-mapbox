@@ -1,6 +1,14 @@
 {
   "name": "@beyonk/svelte-mapbox",
   "version": "12.1.5",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/beyonk/svelte-mapbox.git"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "dev": "vite dev --port 3030",
     "build": "vite build",
@@ -22,10 +30,6 @@
   },
   "exports": {
     ".": "./src/lib/components.js"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/beyonk/svelte-mapbox.git"
   },
   "types": "./components.d.ts",
   "type": "module",
