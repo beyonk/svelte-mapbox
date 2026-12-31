@@ -15,10 +15,10 @@
     "lint": "eslint ."
   },
   "devDependencies": {
-    "@beyonk/eslint-config": "^10.1.1",
+    "@beyonk/eslint-config": "https://pkg.pr.new/@beyonk/eslint-config@f86cf01",
     "@sveltejs/kit": "^2.64.0",
     "@sveltejs/vite-plugin-svelte": "^7.1.2",
-    "eslint": "^9.39.4",
+    "eslint": "^10.17.0",
     "svelte": "^5.56.3",
     "svelte2tsx": "^0.7.56",
     "typescript": "^6.0.3",
